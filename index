@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ReTech - Home</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h2>ReTech</h2>
+<nav>
+<a href="index.html">Home</a>
+<a href="shop.html">Shop</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="home">
+<h1>Premium Refurbished Electronics</h1>
+<p>Save Money. Save the Planet.</p>
+<a href="shop.html" class="btn">Shop Now</a>
+</section>
+
+<footer>
+<p>© 2026 ReTech. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
